@@ -1,24 +1,24 @@
 const checkout = {
-  starter: "https://pay.hotmart.com/F107045842R?off=gt5mxatw&checkoutMode=10&bid=1787261744414",
-  premium: "https://pay.hotmart.com/F107045842R?off=mmvw4n04&checkoutMode=10&bid=1787261750898",
+  starter: "https://pay.hotmart.com/F107045842R?off=pmhuchrp&checkoutMode=10&bid=1787280077826",
+  premium: "https://pay.hotmart.com/F107045842R?off=jc3wwee5&checkoutMode=10&bid=1787279942688",
 };
 
 const benefits = [
-  ["Empieza desde cero", "Aprende preparación, esterilización, envasado y conservación paso a paso."],
-  ["30 recetas fáciles para empezar", "Una selección práctica para dar tus primeros pasos sin sentirte abrumada."],
-  ["100+ recetas para preparar y vender", "Descubre una amplia variedad de conservas para disfrutar en casa, regalar o convertir en productos para vender."],
-  ["Aprende a conservar correctamente", "Almacenamiento, tiempos, etiquetado y cuidados esenciales para cada preparación."],
-  ["Ponle el precio correcto a cada frasco", "Calcula tus costos, define tu margen y descubre cuánto cobrar por cada frasco."],
-  ["Convierte frascos en ingresos", "Organiza tu producción, presenta tus conservas y aprende a ofrecerlas para conseguir tus primeros clientes."],
+  ["Empieza desde cero, sin experiencia", "Aprendes la preparación, esterilización, envasado y conservación paso a paso, tal como si te lo explicara una amiga."],
+  ["30 recetas fáciles para arrancar", "Una selección práctica para que des tus primeros pasos sin complicarte ni frustrarte."],
+  ["100+ recetas para preparar y vender", "Variedades de conservas para disfrutar en casa, regalar o sacarle provecho vendiéndolas en tu barrio o por WhatsApp."],
+  ["Aprende a conservar como se debe", "Almacenamiento, tiempos, etiquetado y cuidados esenciales para que tus preparaciones duren y queden ricas."],
+  ["Ponle el precio justo a cada frasco", "Calcula tus costos, define tu margen y descubre cuánto cobrar para que te salga rentable."],
+  ["Convierte frascos en platita", "Organiza tu producción, presenta tus conservas y aprende a ofrecerlas para conseguir tus primeros clientes."],
 ];
 
 const modules = [
   ["I", "Fundamentos", "Empieza correctamente desde cero"],
-  ["II", "Esterilización", "Prepara tus frascos correctamente"],
+  ["II", "Esterilización", "Prepara tus frascos como corresponde"],
   ["III", "100+ recetas", "Dulces, saladas y combinaciones especiales"],
-  ["IV", "Pimentones y ajíes", "Recetas y combinaciones artesanales"],
+  ["IV", "Ajíes y rocotos", "Recetas y combinaciones artesanales"],
   ["V", "Costos, precios y venta", "Descubre cuánto cobrar por cada frasco"],
-  ["VI", "Almacenamiento", "Almacena y conserva correctamente"],
+  ["VI", "Almacenamiento", "Almacena y conserva como se debe"],
 ];
 
 const deliverables = [
@@ -26,7 +26,7 @@ const deliverables = [
   ["Más de 100 recetas rentables", "/images/materials/02-recetas-rentables.jpg"],
   ["30 recetas seleccionadas para comenzar", "/images/materials/03-recetas-seleccionadas.jpg"],
   ["Conservas Caseras Especiales", "/images/materials/04-conservas-especiales.jpg"],
-  ["Recetas de pimentones y ajíes artesanales", "/images/materials/05-pimentones-ajies.jpg"],
+  ["Recetas de ajíes y rocotos artesanales", "/images/materials/05-pimentones-ajies.jpg"],
   ["Recetas variadas para preparar en casa o vender", "/images/materials/06-recetas-variadas.jpg"],
   ["Guía de Almacenamiento y Conservación", "/images/materials/07-almacenamiento.jpg"],
   ["Manual de etiquetas listas para conservas", "/images/materials/08-etiquetas.jpg"],
@@ -38,28 +38,28 @@ const deliverables = [
 ];
 
 const bonuses = [
-  { title: "Mermeladas Artesanales", label: "BONO 01", value: "$4.500", image: "/images/bonuses/04-produciendo-mermeladas.jpg", description: "Amplía tu repertorio aprendiendo a preparar mermeladas artesanales con diferentes sabores, texturas y presentaciones." },
-  { title: "Tabla práctica de Costos y Precios", label: "BONO 02", value: "$4.000", image: "/images/bonuses/02-costos-precios.jpg", description: "Organiza tus costos, calcula tu margen y llega al precio de venta de cada producto con mayor facilidad." },
-  { title: "Ganancias en un Frasco", label: "BONO 03", value: "$3.800", image: "/images/bonuses/03-ganancias-frasco.jpg", description: "Una guía para dar el siguiente paso: pasar de preparar conservas para casa a organizarlas como productos para vender." },
-  { title: "Guía práctica para conservar mejor tus productos", label: "BONO 04", value: "$4.500", image: "/images/bonuses/01-conservar-mejor.jpg", description: "Una referencia rápida con cuidados para preservar mejor el sabor, la textura y la calidad de tus preparaciones." },
+  { title: "Mermeladas Artesanales", label: "BONO 01", value: "S/ 30", image: "/images/bonuses/04-produciendo-mermeladas.jpg", description: "Amplía tu variedad aprendiendo a preparar mermeladas artesanales con diferentes sabores, texturas y presentaciones. Perfectas para vender o regalar." },
+  { title: "Tabla práctica de Costos y Precios", label: "BONO 02", value: "S/ 25", image: "/images/bonuses/02-costos-precios.jpg", description: "Organiza tus costos, calcula tu margen y llega al precio de venta de cada producto sin complicarte la cabeza." },
+  { title: "Ganancias en un Frasco", label: "BONO 03", value: "S/ 22", image: "/images/bonuses/03-ganancias-frasco.jpg", description: "Una guía para dar el siguiente paso: pasar de preparar conservas para casa a organizarlas como productos para vender en tu comunidad." },
+  { title: "Guía práctica para conservar mejor tus productos", label: "BONO 04", value: "S/ 28", image: "/images/bonuses/01-conservar-mejor.jpg", description: "Una referencia rápida con cuidados para preservar mejor el sabor, la textura y la calidad de tus preparaciones caseras." },
 ];
 
 const testimonials = [
-  ["/images/testimonials/01-carolina.jpg", "Carolina Méndez", "Buenos Aires · Argentina 🇦🇷", "Nunca había hecho conservas y me daba miedo el tema de la esterilización. Empecé con la mermelada de fresa y me salió muy bien. La explicación está tan clara que me dio seguridad desde el primer frasco."],
-  ["/images/testimonials/02-paula.jpg", "Paula Santos", "Córdoba · Argentina 🇦🇷", "Comencé con tres recetas para probar en casa y terminé preparando frascos para mi familia y mis vecinas. Todo está explicado de forma sencilla y fácil de seguir."],
-  ["/images/testimonials/03-mariana.jpg", "Mariana Castro", "Rosario · Argentina 🇦🇷", "La tabla de costos fue lo que más me ayudó. Yo sabía preparar, pero no sabía cuánto cobrar. Ahora ya tengo claro cuánto gasto, cuánto gano y cómo ponerle precio a cada frasco."],
-  ["/images/testimonials/04-fernanda.jpg", "Fernanda Lima", "Mendoza · Argentina 🇦🇷", "Me encantaron las recetas de pimentones y ajíes. Quedan deliciosas, se ven hermosas en el frasco y varias personas ya me preguntaron si las vendo."],
-  ["/images/testimonials/05-beatriz.jpg", "Beatriz Álvarez", "Tucumán · Argentina 🇦🇷", "Nunca había preparado conservas y pensé que iba a ser complicado. Pero empecé con las recetas para principiantes y pude seguir todo sin problema. Ya tengo varios frascos listos en mi cocina."],
-  ["/images/testimonials/06-ana.jpg", "Ana Rodríguez", "Mar del Plata · Argentina 🇦🇷", "Lo que más me gustó es que no es solo un recetario. También aprendí sobre almacenamiento, etiquetas y venta. Me ahorró muchísimo tiempo de búsqueda y pruebas por mi cuenta."],
+  ["/images/testimonials/01-carolina.jpg", "Carolina Quispe", "Lima · Perú 🇵🇪", "Nunca había hecho conservas y me daba miedo lo de la esterilización. Empecé con la mermelada de fresa y me quedó buenazo. Todo está tan clarito que desde el primer frasco me salió bien. Mi familia quedó encantada."],
+  ["/images/testimonials/02-paula.jpg", "Paola Mamani", "Arequipa · Perú 🇵🇪", "Empecé con tres recetas para probar en casa y terminé preparando frascos para toda mi familia y mis vecinas. Todo está explicado bien facilito y se entiende al toque."],
+  ["/images/testimonials/03-mariana.jpg", "Mariela Castro", "Cusco · Perú 🇵🇪", "La tabla de costos fue lo que más me ayudó, de verdad. Yo sabía preparar pero no sabía cuánto cobrar. Ahora ya tengo clarito cuánto gasto, cuánto gano y cómo ponerle precio a cada frasco."],
+  ["/images/testimonials/04-fernanda.jpg", "Fernanda Llanos", "Trujillo · Perú 🇵🇪", "Me encantaron las recetas de ajíes y rocotos. Quedan riquísimas, se ven bacanes en el frasco y varias personas ya me preguntaron si las vendo por WhatsApp."],
+  ["/images/testimonials/05-beatriz.jpg", "Beatriz Flores", "Piura · Perú 🇵🇪", "Pensé que iba a ser complicado pero arranqué con las recetas para principiantes y pude seguir todo sin problema. Ya tengo varios frascos listos en mi cocina y mi esposo ya los quiere vender jajaja."],
+  ["/images/testimonials/06-ana.jpg", "Ana Rojas", "Chiclayo · Perú 🇵🇪", "Lo que más me gustó es que no es solo un recetario. También aprendí sobre almacenamiento, etiquetas y cómo vender. Me ahorró un montón de tiempo de búsqueda y pruebas por mi cuenta."],
 ];
 
 const faqs = [
-  ["¿Necesito experiencia previa?", "No. La guía comienza desde los fundamentos y explica cada proceso paso a paso, con un lenguaje sencillo."],
-  ["¿Qué tipos de conservas voy a aprender?", "Encontrarás recetas dulces, saladas, encurtidos, mermeladas, pimentones, ajíes y preparaciones especiales."],
-  ["¿Puedo usar las recetas para vender?", "Sí. El material incluye recetas rentables, tabla de costos, cálculo de precios y guías para organizar tus ventas."],
-  ["¿Cómo recibo el material?", "Después de la confirmación del pago, recibes acceso digital al material para consultarlo desde tu celular o computadora."],
-  ["¿El acceso vence?", "No. El acceso al material es de por vida para que avances a tu ritmo y vuelvas a consultarlo cuando quieras."],
-  ["¿Qué pasa si no es para mí?", "Tu compra está protegida por una garantía de 30 días. Puedes solicitar el reembolso dentro de ese período."],
+  ["¿Necesito experiencia previa?", "Para nada. La guía empieza desde los fundamentos y explica cada proceso paso a paso, con un lenguaje bien sencillo, como si te lo explicara una amiga."],
+  ["¿Qué tipos de conservas voy a aprender?", "Vas a encontrar recetas dulces, saladas, encurtidos, mermeladas, ajíes, rocotos y preparaciones especiales con insumos peruanos."],
+  ["¿Puedo usar las recetas para vender?", "Claro que sí. El material incluye recetas rentables, tabla de costos, cálculo de precios y guías para organizar tus ventas, incluso por WhatsApp."],
+  ["¿Cómo recibo el material?", "Después de confirmar tu pago, recibes acceso digital al material para revisarlo desde tu celular o computadora, donde quieras."],
+  ["¿El acceso vence?", "No, para nada. El acceso al material es de por vida para que avances a tu ritmo y lo consultes cuando quieras."],
+  ["¿Qué pasa si no es para mí?", "Tu compra está protegida por una garantía de 30 días. Puedes pedir la devolución dentro de ese plazo, sin preguntas."],
 ];
 
 function ArrowButton({ href, children, light = false }: { href: string; children: React.ReactNode; light?: boolean }) {
@@ -71,23 +71,23 @@ function HeroMedia() {
     <div className="image-shadow" />
     <img src="/images/especialista-conservas.webp" alt="Especialista en conservas caseras junto a frascos y su guía de recetas" />
     <div className="seal"><i>incluye</i><strong>100+</strong><span>recetas</span></div>
-    <span className="flag-badge flag-top-left" aria-hidden="true">🇦🇷</span>
+    <span className="flag-badge flag-top-left" aria-hidden="true">🇵🇪</span>
   </div>;
 }
 
 export default function Home() {
-  const ticker = ["🇦🇷 Edición limitada · oferta válida solo por hoy", "Acceso de por vida", "+100 recetas rentables", "Garantía de 30 días", "Entrega digital inmediata"];
+  const ticker = ["🇵🇪 Edición limitada · oferta válida solo por hoy", "Acceso de por vida", "+100 recetas rentables", "Garantía de 30 días", "Entrega digital inmediata"];
   return <main>
     <div className="ticker" aria-label="Información de la oferta"><div>{[...ticker, ...ticker, ...ticker].map((item, i) => <span key={i} aria-hidden={i >= ticker.length}><i>✦</i>{item}</span>)}</div></div>
 
     <section className="hero paper"><div className="container hero-grid">
       <div className="hero-copy">
-        <p className="eyebrow">🇦🇷 Guías + recetas + herramientas de venta</p>
+        <p className="eyebrow">🇵🇪 Guías + recetas + herramientas de venta</p>
         <h1><strong>+100 recetas de</strong><br/><em>conservas caseras</em><br/><mark>para preparar y vender</mark></h1>
-        <p className="hero-lead">Convierte ingredientes simples en conservas artesanales que puedes disfrutar en casa o vender.</p>
+        <p className="hero-lead">Convierte ingredientes simples en conservas artesanales que puedes disfrutar en casa o vender por WhatsApp y en tu barrio.</p>
         <div className="mobile-hero-media"><HeroMedia /></div>
-        <div className="hero-action"><ArrowButton href="#ofertas">Quiero las +100 recetas</ArrowButton><div className="price"><del>$26.900</del><strong>$9.900</strong><small>solo hoy</small></div></div>
-        <p className="hero-detail">Aprende paso a paso a preparar más de 100 conservas artesanales, almacenarlas correctamente, calcular tus costos y convertir tus recetas favoritas en productos para vender.</p>
+        <div className="hero-action"><ArrowButton href="#ofertas">Quiero las +100 recetas</ArrowButton><div className="price"><del>S/ 55</del><strong>S/ 20</strong><small>solo hoy</small></div></div>
+        <p className="hero-detail">Aprende paso a paso a preparar más de 100 conservas artesanales, almacenarlas correctamente, calcular tus costos y convertir tus recetas favoritas en productos para vender en tu comunidad.</p>
         <div className="trust"><span>♢ Pago seguro</span><span>↻ Garantía de 30 días</span><span>∞ Acceso de por vida</span></div>
       </div>
       <div className="desktop-hero-media"><HeroMedia /></div>
@@ -97,23 +97,23 @@ export default function Home() {
 
     <section className="dark-section section paper"><div className="container split">
       <div className="feature-image story-image"><div/><img src="/images/preserves-collage.webp" alt="Selección de conservas artesanales en frascos de vidrio" loading="lazy"/></div>
-      <div><p className="eyebrow warm">Una habilidad que puede valer mucho más de lo que cuesta</p><h2>Transforma ingredientes simples en <em>productos con valor.</em></h2><p className="intro">Unos vegetales, un frasco y la preparación correcta pueden convertirse en una conserva artesanal que luce especial, sabe increíble y está lista para disfrutar, regalar o vender.</p><ul className="editorial-list">{["Convierte ingredientes cotidianos en conservas con apariencia artesanal", "Crea sabores y combinaciones que no encuentras fácilmente en el supermercado", "Prepara frascos bonitos para servir, regalar o vender", "Amplía tu variedad con más de 100 recetas diferentes", "Aprende a calcular cuánto te cuesta producir cada frasco", "Ponle precio a tus conservas y conviértelas en una opción de ingreso"].map((item, i) => <li key={item}><span>{String(i + 1).padStart(2, "0")}</span>{item}</li>)}</ul><ArrowButton href="#ofertas" light>Quiero preparar mis conservas</ArrowButton></div>
+      <div><p className="eyebrow warm">Una habilidad que puede valer mucho más de lo que cuesta</p><h2>Transforma ingredientes simples en <em>productos con valor.</em></h2><p className="intro">Unos vegetales, un frasco y la preparación correcta pueden convertirse en una conserva artesanal que luce especial, sabe buenazo y está lista para disfrutar, regalar o vender por WhatsApp.</p><ul className="editorial-list">{["Convierte ingredientes del mercado en conservas con apariencia artesanal", "Crea sabores y combinaciones que no encuentras fácilmente en las tiendas", "Prepara frascos bonitos para servir, regalar o vender en tu barrio", "Amplía tu variedad con más de 100 recetas diferentes", "Aprende a calcular cuánto te cuesta producir cada frasco", "Ponle precio a tus conservas y conviértelas en una fuente de ingresos"].map((item, i) => <li key={item}><span>{String(i + 1).padStart(2, "0")}</span>{item}</li>)}</ul><ArrowButton href="#ofertas" light>Quiero preparar mis conservas</ArrowButton></div>
     </div></section>
 
     <section className="chapters paper section"><div className="container"><div className="section-heading"><h2>Todo el proceso, organizado en <em>6 áreas clave.</em></h2><p>No es solo un recetario. Aprendes desde los primeros cuidados del frasco hasta la preparación, conservación, costos y precio de venta de tus conservas.</p></div><div className="chapter-grid">{modules.map(([num, title, subtitle]) => <article key={num}><span>Mód. {num}</span><h3>{title}</h3><p>{subtitle}</p></article>)}</div><div className="gallery-heading"><div><h3>13 materiales para preparar, conservar y vender tus propias conservas.</h3><p>Recetarios y guías prácticas para acompañarte desde el primer frasco hasta el precio de venta.</p></div></div><div className="deliverables-grid">{deliverables.map(([item, image], i) => <article key={item}><span>{String(i + 1).padStart(2, "0")}</span><div className="mini-cover"><img src={image} alt={item} loading="lazy"/></div><h4>{item}</h4></article>)}</div></div></section>
 
-    <section className="bonus section paper"><div className="container"><div className="bonus-heading"><div><p className="eyebrow">4 bonos extras incluidos</p><h2>Llévate hoy <em>$16.800 en materiales adicionales.</em></h2></div><img src="/images/cards/sales-gift-set.jpg" alt="Conservas artesanales presentadas como regalos" loading="lazy"/></div><div className="bonus-grid">{bonuses.map((bonus) => <article key={bonus.title}><header><span>{bonus.label}</span><b>Gratis hoy</b></header><img src={bonus.image} alt={bonus.title} loading="lazy"/><h3>{bonus.title}</h3><p>{bonus.description}</p><footer><span>Valor</span><del>{bonus.value}</del></footer></article>)}</div><p className="fine-print">Los 4 bonos tienen un valor total de $16.800. Hoy están incluidos junto con todo el material principal.</p></div></section>
+    <section className="bonus section paper"><div className="container"><div className="bonus-heading"><div><p className="eyebrow">4 bonos extras incluidos</p><h2>Llévate hoy <em>S/ 105 en materiales adicionales.</em></h2></div><img src="/images/cards/sales-gift-set.jpg" alt="Conservas artesanales presentadas como regalos" loading="lazy"/></div><div className="bonus-grid">{bonuses.map((bonus) => <article key={bonus.title}><header><span>{bonus.label}</span><b>Gratis hoy</b></header><img src={bonus.image} alt={bonus.title} loading="lazy"/><h3>{bonus.title}</h3><p>{bonus.description}</p><footer><span>Valor</span><del>{bonus.value}</del></footer></article>)}</div><p className="fine-print">Los 4 bonos tienen un valor total de S/ 105. Hoy están incluidos junto con todo el material principal.</p></div></section>
 
     <section className="pricing section paper" id="ofertas"><div className="container"><div className="center-heading"><h2>Elige cómo quieres <em>empezar.</em></h2><p>Un solo pago. Acceso de por vida. Elige entre la edición esencial o llévate la colección completa.</p></div><div className="pricing-grid">
-      <Offer edition="Guía Esencial" title="Guía Esencial de Conservas" price="$9.900" oldPrice="$26.900" href={checkout.starter} buttonLabel="Quiero la Guía Esencial" features={["100+ recetas para preparar y vender", "30 recetas fáciles para empezar", "Conservas especiales", "Almacenamiento y conservación", "Acceso de por vida"]} unavailable={["Tabla de costos y precios", "Guías de ventas y ganancias", "Consejos para conservar mejor"]}/>
-      <Offer edition="Edición completa" title="Colección Completa de Conservas" price="$12.900" oldPrice="$39.900" priceNote="Solo $3.000 más que la Guía Esencial" href={checkout.premium} buttonLabel="Quiero todo por $12.900" featured features={["Todo lo incluido en la Guía Esencial", "Videoclases paso a paso", "Recetas de pimentones y ajíes artesanales", "Tabla práctica de costos y precios", "Guías para vender tus conservas", "Materiales sobre precios y ganancias", "Acceso de por vida"]} bonuses={["Manual de etiquetas para conservas", "Guía Ganancias en un Frasco", "Mermeladas Artesanales", "Guía práctica de conservación"]}/>
-    </div><div className="pricing-notes"><strong>Ambas ediciones son de pago único y tienen acceso de por vida.</strong><span>Además, contás con 30 días para probar el material.</span></div></div></section>
+      <Offer edition="Paquete Básico" title="Guía Esencial de Conservas" price="S/ 20" oldPrice="S/ 55" href={checkout.starter} buttonLabel="Quiero la Guía Esencial" features={["100+ recetas para preparar y vender", "30 recetas fáciles para empezar", "Conservas especiales", "Almacenamiento y conservación", "Acceso de por vida"]} unavailable={["Tabla de costos y precios", "Guías de ventas y ganancias", "Consejos para conservar mejor"]}/>
+      <Offer edition="Paquete Completo" title="Colección Completa de Conservas" price="S/ 28" oldPrice="S/ 75" priceNote="Solo S/ 8 más que el Paquete Básico" href={checkout.premium} buttonLabel="Quiero todo por S/ 28" featured features={["Todo lo incluido en el Paquete Básico", "Videoclases paso a paso", "Recetas de ajíes y rocotos artesanales", "Tabla práctica de costos y precios", "Guías para vender tus conservas", "Materiales sobre precios y ganancias", "Acceso de por vida"]} bonuses={["Manual de etiquetas para conservas", "Guía Ganancias en un Frasco", "Mermeladas Artesanales", "Guía práctica de conservación"]}/>
+    </div><div className="pricing-notes"><strong>Ambos paquetes son de pago único y tienen acceso de por vida.</strong><span>Además, tienes 30 días para probar el material sin ningún riesgo.</span></div></div></section>
 
     <section className="testimonials section paper"><div className="container"><h2>Lo que dicen quienes ya empezaron a <em>preparar sus conservas.</em></h2><div className="testimonial-grid">{testimonials.map(([photo, name, location, quote]) => <figure key={name}><figcaption><img className="avatar" src={photo} alt={`Foto de ${name}`} loading="lazy"/><div><strong>{name}</strong><span>{location}</span></div></figcaption><blockquote>{quote}</blockquote><div className="stars" aria-label="5 de 5 estrellas">★★★★★</div></figure>)}</div><div className="center-action"><ArrowButton href="#ofertas">Quiero empezar hoy</ArrowButton></div></div></section>
 
     <section className="faq section paper"><div className="narrow"><p className="eyebrow">Antes de empezar</p><h2>Preguntas <em>frecuentes.</em></h2><div className="faq-list">{faqs.map(([question, answer], i) => <details key={question}><summary><span>{String(i + 1).padStart(2, "0")}</span><strong>{question}</strong><b aria-hidden="true">+</b></summary><p>{answer}</p></details>)}</div></div></section>
 
-    <footer className="site-footer paper"><div className="container"><div className="footer-grid"><h2>🇦🇷 Conservas<br/><em>caseras</em> <mark>rentables</mark><br/>desde casa.</h2><div><span>La colección</span><p>Recetas, conservación, costos, precios y ventas reunidos en un solo material digital.</p></div><div><span>Acceso</span><p>Entrega digital inmediata. Tuyo para siempre, con garantía de devolución de 30 días.</p></div></div><div className="footer-bottom"><span>© 2026 · Todos los derechos reservados 🇦🇷</span><span>Prepara · Conserva · Emprende</span></div></div></footer>
+    <footer className="site-footer paper"><div className="container"><div className="footer-grid"><h2>🇵🇪 Conservas<br/><em>caseras</em> <mark>rentables</mark><br/>desde casa.</h2><div><span>La colección</span><p>Recetas, conservación, costos, precios y ventas reunidos en un solo material digital.</p></div><div><span>Acceso</span><p>Entrega digital inmediata. Tuyo para siempre, con garantía de devolución de 30 días.</p></div></div><div className="footer-bottom"><span>© 2026 · Todos los derechos reservados 🇵🇪</span><span>Prepara · Conserva · Emprende</span></div></div></footer>
   </main>;
 }
 
